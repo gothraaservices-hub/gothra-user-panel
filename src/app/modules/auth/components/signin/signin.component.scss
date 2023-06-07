@@ -1,3 +1,33 @@
+@import "/src/theme/colors.scss";
+
 .row {
     height: 100vh;
+}
+
+.wrapper-text {
+    .title {
+        font-weight: 500;
+        font-size: 25px;
+        margin-bottom: 5px;
+    }
+
+    .text {
+        color: $color-text-grey;
+        font-weight: 300;
+    }
+}
+
+form {
+    width: 60%;
+    margin: 0 auto;
+    height: 100vh;
+
+    button {
+        padding: 10px;
+    }
+
+    .text-signup {
+        color: $color-text-grey;
+        font-size: 14px;
+    }
 }

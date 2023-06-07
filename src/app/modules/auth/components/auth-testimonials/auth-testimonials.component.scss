@@ -24,14 +24,14 @@
         }
 
         .designation {
-            color: $color-auth-testimonials-text-grey;
+            color: $color-text-grey;
         }
     }
 
     .row-footer {
 
         .txt-copy {
-            color: $color-auth-testimonials-text-grey;
+            color: $color-text-grey;
         }
 
         .wrapper-email {
@@ -42,9 +42,7 @@
             }
 
             a {
-                position: relative;
-                top: 2px;
-                color: $color-auth-testimonials-text-grey;
+                color: $color-text-grey;
             }
         }
     }

@@ -1,0 +1,10 @@
+@import "./colors.scss";
+
+.a-link {
+    color: $color-primary;
+}
+
+.a-link:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
