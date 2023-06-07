@@ -1,5 +1,17 @@
 @import "./colors.scss";
 
+.button-social {
+    background-color: $color-white;
+    border: 1.5px solid $color-primary;
+    border-radius: 8px;
+
+    span {
+        margin-left: 10px;
+        position: relative;
+        top: 2px;
+    }
+}
+
 .button-primary {
     background-color: $color-primary;
     color: $color-white;
