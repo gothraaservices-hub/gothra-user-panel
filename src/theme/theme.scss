@@ -1,0 +1,17 @@
+*,
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+button:focus {
+    outline: 0;
+}
+
+a {
+    text-decoration: none;
+    color: initial;
+}

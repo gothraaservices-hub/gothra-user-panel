@@ -1,0 +1,51 @@
+@import "/src/theme/colors.scss";
+
+.wrapper {
+    background-color: $color-auth-testimonials-bg;
+    height: 100%;
+
+    .wrapper-testimonial {
+        .wrapper-stars {
+            img {
+                margin: 0 10px;
+            }
+        }
+    }
+
+    .wrapper-person {
+        img {
+            margin-bottom: 10px;
+        }
+
+        .name {
+            font-weight: 500;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .designation {
+            color: $color-auth-testimonials-text-grey;
+        }
+    }
+
+    .row-footer {
+
+        .txt-copy {
+            color: $color-auth-testimonials-text-grey;
+        }
+
+        .wrapper-email {
+            text-align: right;
+
+            img {
+                margin-right: 5px;
+            }
+
+            a {
+                position: relative;
+                top: 2px;
+                color: $color-auth-testimonials-text-grey;
+            }
+        }
+    }
+}
