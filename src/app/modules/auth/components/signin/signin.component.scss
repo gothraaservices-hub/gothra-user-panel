@@ -1,18 +1,5 @@
 @import "/src/theme/colors.scss";
 
-.wrapper-text {
-    .title {
-        font-weight: 500;
-        font-size: 25px;
-        margin-bottom: 5px;
-    }
-
-    .text {
-        color: $color-text-grey;
-        font-weight: 300;
-    }
-}
-
 .col-left {
     @media (max-width: 768px) {
         display: none;
@@ -20,6 +7,18 @@
 }
 
 .col-right {
+    .wrapper-text {
+        .title {
+            font-weight: 500;
+            font-size: 25px;
+            margin-bottom: 5px;
+        }
+
+        .text {
+            color: $color-text-grey;
+            font-weight: 300;
+        }
+    }
 
     @media (min-width: 768px) {
         display: flex;
