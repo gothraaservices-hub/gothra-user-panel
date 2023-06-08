@@ -1,17 +1,44 @@
 @import "/src/theme/colors.scss";
 
 .row-footer {
+    @media (min-width: 768px) and (max-width: 880px) {
+        padding-right: 15px !important;
+        padding-left: 15px !important;
+    }
+
     @media (max-width: 768px) {
         padding-right: 0 !important;
         padding-left: 0 !important;
     }
 
-    .txt-copy {
-        color: $color-text-grey;
+    @media (max-width: 575px) {
+        margin-top: 30px;
     }
+
+    .col-copy {
+        @media (max-width: 575px) {
+            order: 2;
+        }
+
+        .txt-copy {
+            color: $color-text-grey;
+
+            @media (max-width: 575px) {
+                text-align: center;
+                margin-bottom: 0;
+            }
+        }
+    }
+
 
     .wrapper-email {
         text-align: right;
+
+        @media (max-width: 575px) {
+            text-align: center;
+            order: 1;
+            padding-bottom: 5px;
+        }
 
         img {
             margin-right: 5px;
@@ -21,4 +48,5 @@
             color: $color-text-grey;
         }
     }
+
 }
