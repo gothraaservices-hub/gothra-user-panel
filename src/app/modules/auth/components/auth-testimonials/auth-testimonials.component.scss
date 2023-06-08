@@ -2,7 +2,7 @@
 
 .wrapper {
     background-color: $color-auth-testimonials-bg;
-    height: 100%;
+    height: 100vh;
 
     .wrapper-testimonial {
         .wrapper-stars {
@@ -25,25 +25,6 @@
 
         .designation {
             color: $color-text-grey;
-        }
-    }
-
-    .row-footer {
-
-        .txt-copy {
-            color: $color-text-grey;
-        }
-
-        .wrapper-email {
-            text-align: right;
-
-            img {
-                margin-right: 5px;
-            }
-
-            a {
-                color: $color-text-grey;
-            }
         }
     }
 }

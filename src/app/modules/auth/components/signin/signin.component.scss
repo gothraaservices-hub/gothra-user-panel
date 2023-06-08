@@ -1,9 +1,5 @@
 @import "/src/theme/colors.scss";
 
-.row {
-    height: 100vh;
-}
-
 .wrapper-text {
     .title {
         font-weight: 500;
@@ -17,17 +13,63 @@
     }
 }
 
-form {
-    width: 60%;
-    margin: 0 auto;
-    height: 100vh;
+.col-left {
+    @media (max-width: 768px) {
+        display: none;
+    }
+}
 
-    button {
-        padding: 10px;
+.col-right {
+
+    @media (min-width: 768px) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
 
-    .text-signup {
-        color: $color-text-grey;
-        font-size: 14px;
+    form {
+        width: 60%;
+        margin: 0 auto;
+
+        @media (max-width: 768px) {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100vh;
+        }
+
+        @media (max-width: 1200px) {
+            width: 80%;
+        }
+
+        button {
+            padding: 10px;
+            width: 100%;
+        }
+
+        .text-signup {
+            color: $color-text-grey;
+            font-size: 14px;
+        }
+    }
+}
+
+app-auth-tesimonitials-header {
+    @media (max-width: 768px) {
+        display: block;
+    }
+
+    @media (min-width: 768px) {
+        display: none;
+    }
+}
+
+app-auth-tesimonitials-footer {
+    @media (max-width: 768px) {
+        display: block;
+    }
+
+    @media (min-width: 768px) {
+        display: none;
     }
 }

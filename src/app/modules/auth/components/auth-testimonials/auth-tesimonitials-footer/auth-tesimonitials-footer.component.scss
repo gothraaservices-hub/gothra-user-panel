@@ -1,0 +1,24 @@
+@import "/src/theme/colors.scss";
+
+.row-footer {
+    @media (max-width: 768px) {
+        padding-right: 0 !important;
+        padding-left: 0 !important;
+    }
+
+    .txt-copy {
+        color: $color-text-grey;
+    }
+
+    .wrapper-email {
+        text-align: right;
+
+        img {
+            margin-right: 5px;
+        }
+
+        a {
+            color: $color-text-grey;
+        }
+    }
+}
