@@ -17,7 +17,7 @@ export class AuthTestimonialsComponent implements OnInit {
     touchDrag: false,
     pullDrag: false,
     dots: true,
-    autoplay: false,
+    autoplay: true,
     navSpeed: 1000,
     autoplayTimeout: 3000,
     navText: ['', ''],
