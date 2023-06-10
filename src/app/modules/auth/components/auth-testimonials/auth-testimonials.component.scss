@@ -3,28 +3,29 @@
 .wrapper {
     background-color: $color-auth-testimonials-bg;
     height: 100vh;
+}
 
-    .wrapper-testimonial {
-        .wrapper-stars {
-            img {
-                margin: 0 10px;
-            }
-        }
+.wrapper-nav {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    top: -23px;
+    padding: 0 25%;
+
+    @media (max-width: 1200px) {
+        padding: 0 20%;
     }
 
-    .wrapper-person {
-        img {
-            margin-bottom: 10px;
-        }
+    @media (max-width: 992px) {
+        padding: 0 10%;
+    }
 
-        .name {
-            font-weight: 500;
-            font-size: 18px;
-            margin-bottom: 5px;
-        }
+    @media (max-width: 800px) {
+        padding: 0;
+    }
 
-        .designation {
-            color: $color-text-grey;
-        }
+    img {
+        z-index: 1000;
+        cursor: pointer;
     }
 }

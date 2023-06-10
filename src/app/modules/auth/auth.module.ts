@@ -1,7 +1,11 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
-
 import { AuthRoutingModule } from './auth-routing.module';
+
+import { SharedModule } from '../shared/shared.module';
+
+import { CarouselModule } from 'ngx-owl-carousel-o';
+
 import { SigninComponent } from './components/signin/signin.component';
 import { SignupComponent } from './components/signup/signup.component';
 import { ResetPasswordComponent } from './components/reset-password/reset-password.component';
@@ -19,11 +23,14 @@ import { AuthTesimonitialsFooterComponent } from './components/auth-testimonials
     ForgotPasswordComponent,
     AuthTestimonialsComponent,
     AuthTesimonitialsHeaderComponent,
-    AuthTesimonitialsFooterComponent
+    AuthTesimonitialsFooterComponent,
   ],
   imports: [
     CommonModule,
-    AuthRoutingModule
+    AuthRoutingModule,
+    CarouselModule,
+
+    SharedModule
   ]
 })
 export class AuthModule { }
