@@ -1,0 +1,15 @@
+.form-label {
+    margin-bottom: 4px;
+}
+
+.form-control::placeholder {
+    font-size: 15px;
+    font-weight: 400;
+    color: $color-text-grey;
+}
+
+.txt-hint {
+    font-weight: 300;
+    color: $color-text-grey;
+    font-size: 14px;
+}

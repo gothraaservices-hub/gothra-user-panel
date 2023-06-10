@@ -1,0 +1,51 @@
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12 col-md-6 col-left">
+            <app-auth-testimonials></app-auth-testimonials>
+        </div>
+        <div class="col-12 col-md-6 col-right">
+            <form>
+                <app-auth-tesimonitials-header></app-auth-tesimonitials-header>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="wrapper-text mt-5 mb-4">
+                            <p class="title">Sign Up</p>
+                            <p class="text">Hi, Welcome to Gothraa</p>
+                        </div>
+                        <div class="mb-4">
+                            <label for="first-name" class="form-label">First name</label>
+                            <input type="text" class="form-control" placeholder="Enter your first name">
+                        </div>
+                        <div class="mb-4">
+                            <label for="last-name" class="form-label">Last name</label>
+                            <input type="text" class="form-control" placeholder="Enter your last name">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Enter your email">
+                        </div>
+                        <div class="mb-4">
+                            <label for="password" class="form-label">Password</label>
+                            <input type="password" class="form-control" placeholder="Enter your password">
+                            <span class="txt-hint mt-2">Must be at least 8 characters.</span>
+                        </div>
+
+                        <button class="button-primary mb-4">Get Started</button>
+                        <button class="button-social mb-4">
+                            <img src="/assets/icons/icon-google.svg" alt="Icon Google">
+                            <span>Continue with Google</span>
+                        </button>
+                        <button class="button-social mb-4">
+                            <img src="/assets/icons/icon-facebook.svg" alt="Icon Faecbook">
+                            <span>Continue with Facebook</span>
+                        </button>
+
+                        <p class="text-signup text-center mb-5">Already have an account? <a class="a-link"
+                                routerLink="/auth/signin">Sign In</a></p>
+                    </div>
+                </div>
+                <app-auth-tesimonitials-footer></app-auth-tesimonitials-footer>
+            </form>
+        </div>
+    </div>
+</div>
