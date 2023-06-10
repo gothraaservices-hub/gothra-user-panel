@@ -1,4 +1,5 @@
 import { NgModule } from '@angular/core';
+
 import { RouterModule, Routes } from '@angular/router';
 
 const routes: Routes = [
@@ -12,6 +13,12 @@ const routes: Routes = [
     loadChildren: () =>
       import('./modules/auth/auth.module')
         .then(m => m.AuthModule)
+  },
+  {
+    path: 'my-sales',
+    loadChildren: () =>
+      import('./modules/my-sales/my-sales.module')
+        .then(m => m.MySalesModule)
   }
 ];
 
