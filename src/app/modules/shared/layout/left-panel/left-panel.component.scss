@@ -27,7 +27,7 @@
                 a {
                     width: 100%;
                     display: inline-block;
-                    padding: 10px;
+                    padding: 12px 10px;
                     border-radius: 8px;
 
                     img {
@@ -39,7 +39,7 @@
             }
 
             li:hover {
-                background-color: $color-secondary;
+                background: rgba(0, 0, 0, .04);
                 cursor: pointer;
                 border-radius: 8px;
                 transition: 0.2s;
