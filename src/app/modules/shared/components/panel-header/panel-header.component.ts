@@ -13,7 +13,5 @@ export class PanelHeaderComponent implements OnInit {
     private router: Router
   ) { }
 
-  ngOnInit(): void {
-    console.log(this.router.url)
-  }
+  ngOnInit(): void { }
 }

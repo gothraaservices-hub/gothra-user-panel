@@ -1,0 +1,14 @@
+<div class="row mb-4">
+    <div class="col-md-12">
+        <ul class="tabs">
+            <li [ngClass]="currentTab === 'INDIVIDUAL' ? 'active' : '' " (click)="onClickTab('INDIVIDUAL')">Individual
+            </li>
+            <li [ngClass]="currentTab === 'GROUP' ? 'active' : '' " (click)="onClickTab('GROUP')">Group
+            </li>
+            <li [ngClass]="currentTab === 'PRE_SALES' ? 'active' : '' " (click)="onClickTab('PRE_SALES')">Pre Sales
+            </li>
+        </ul>
+    </div>
+</div>
+
+<router-outlet></router-outlet>

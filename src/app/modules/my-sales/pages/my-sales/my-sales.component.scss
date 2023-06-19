@@ -1,0 +1,32 @@
+@import "/src/theme/colors.scss";
+
+.tabs {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: inline-block;
+        margin-right: 20px;
+        font-weight: 300;
+        color: $color-text-grey;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    li:hover {
+        font-weight: 300;
+        color: $color-dark-blue;
+        transition: 0.2s;
+    }
+
+    .active {
+        font-weight: 400;
+        color: $color-dark-blue;
+        border-bottom: 2px solid $color-dark-blue;
+    }
+
+    .active:hover {
+        font-weight: 400;
+    }
+}

@@ -1,0 +1,23 @@
+@import "/src/theme/colors.scss";
+
+.col-no-application {
+    height: 70vh;
+
+    .wrapper-no-application {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: 100%;
+        justify-content: center;
+    }
+
+    .title {
+        font-size: 20px;
+    }
+
+    .text {
+        color: $color-text-grey;
+        width: 60%;
+        text-align: center;
+    }
+}
