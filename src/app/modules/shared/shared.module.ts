@@ -8,12 +8,14 @@ import { RightPanelComponent } from './layout/right-panel/right-panel.component'
 import { MatExpansionModule } from '@angular/material/expansion';
 
 import { EnumeratePipe } from 'src/app/pipes/enumerate.pipe';
+import { PanelHeaderComponent } from './components/panel-header/panel-header.component';
 
 @NgModule({
   declarations: [
     LeftPanelComponent,
     RightPanelComponent,
     EnumeratePipe,
+    PanelHeaderComponent,
   ],
   exports: [
     EnumeratePipe

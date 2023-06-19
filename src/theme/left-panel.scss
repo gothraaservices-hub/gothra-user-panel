@@ -17,6 +17,10 @@
                 }
             }
         }
+
+        .mat-expansion-panel-header[aria-disabled=true] {
+            color: initial;
+        }
     }
 
     ul {
