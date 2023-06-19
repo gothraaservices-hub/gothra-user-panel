@@ -8,6 +8,7 @@ import { Router } from '@angular/router';
 })
 export class MySalesComponent implements OnInit {
 
+  public displayTabs: boolean = false;
   public currentTab: string = 'INDIVIDUAL';
 
   constructor(

@@ -7,6 +7,7 @@ import { MySalesComponent } from './pages/my-sales/my-sales.component';
 import { PreSalesComponent } from './pages/my-sales/pre-sales/pre-sales.component';
 import { GroupSalesComponent } from './pages/my-sales/group-sales/group-sales.component';
 import { IndividualSalesComponent } from './pages/my-sales/individual-sales/individual-sales.component';
+import { IndependentDelaerApplicationFormComponent } from './pages/my-sales/individual-sales/independent-delaer-application-form/independent-delaer-application-form.component';
 
 const routes: Routes = [
   {
@@ -28,6 +29,10 @@ const routes: Routes = [
           {
             path: 'pre-sales',
             component: PreSalesComponent,
+          },
+          {
+            path: 'application',
+            component: IndependentDelaerApplicationFormComponent,
           },
         ]
       }
