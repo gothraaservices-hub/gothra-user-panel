@@ -23,7 +23,8 @@ import { PanelHeaderComponent } from './components/panel-header/panel-header.com
     EnumeratePipe,
 
     MatRadioModule,
-    MatCheckboxModule
+    MatCheckboxModule,
+    MatExpansionModule,
   ],
   imports: [
     CommonModule,

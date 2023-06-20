@@ -9,6 +9,8 @@ import { Router } from '@angular/router';
 export class IndividualSalesComponent implements OnInit {
 
   public isVerified: boolean = false;
+  panelOpenState = false;
+
 
   constructor(
     private router: Router

@@ -10,6 +10,7 @@ import { PreSalesComponent } from './pages/my-sales/pre-sales/pre-sales.componen
 import { GroupSalesComponent } from './pages/my-sales/group-sales/group-sales.component';
 import { IndividualSalesComponent } from './pages/my-sales/individual-sales/individual-sales.component';
 import { IndependentDelaerApplicationFormComponent } from './pages/my-sales/individual-sales/independent-delaer-application-form/independent-delaer-application-form.component';
+import { MySalesStatHeaderComponent } from './components/my-sales-stat-header/my-sales-stat-header.component';
 
 @NgModule({
   declarations: [
@@ -18,6 +19,7 @@ import { IndependentDelaerApplicationFormComponent } from './pages/my-sales/indi
     PreSalesComponent,
     MySalesComponent,
     IndependentDelaerApplicationFormComponent,
+    MySalesStatHeaderComponent,
   ],
   imports: [
     CommonModule,
