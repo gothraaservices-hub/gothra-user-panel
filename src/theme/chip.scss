@@ -1,0 +1,19 @@
+@import "/src/theme/colors.scss";
+
+.chip-primary {
+    background-color: $color-secondary;
+    color: $color-primary;
+    padding: 5px;
+    font-size: 13px;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+
+.chip-green {
+    background-color: $color-secondary-green;
+    color: $color-green;
+    padding: 5px;
+    font-size: 13px;
+    border-radius: 10px;
+    margin-left: 5px;
+}

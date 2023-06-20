@@ -23,8 +23,11 @@
 }
 
 .wrapper-table {
+    position: relative;
     border: 2px solid $color-layout-border-grey;
     border-radius: 8px;
+    // min-height: 60vh;
+    padding-bottom: 65px;
 
     .wrapper-table-header {
         border-bottom: 2px solid $color-layout-border-grey;
@@ -49,6 +52,7 @@
                 background-color: $color-secondary;
                 color: $color-primary;
                 padding: 5px;
+                font-size: 13px;
                 border-radius: 10px;
                 margin-left: 5px;
             }
@@ -61,6 +65,8 @@
     }
 
     .wrapper-table-filter {
+        border-bottom: 2px solid $color-layout-border-grey;
+
         .input-search {
             width: 40%;
         }
@@ -68,6 +74,14 @@
         .input-filter {
             width: 40%;
             margin: 0 0 0 auto;
+        }
+    }
+
+    .wrapper-table-body {
+        .pagination {
+            position: absolute;
+            right: 15px;
+            bottom: 0;
         }
     }
 }

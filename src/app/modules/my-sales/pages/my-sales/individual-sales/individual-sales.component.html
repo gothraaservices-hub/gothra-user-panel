@@ -11,9 +11,9 @@
     </div>
 </div>
 
-<app-my-sales-stat-header></app-my-sales-stat-header>
+<app-my-sales-stat-header *ngIf="isVerified"></app-my-sales-stat-header>
 
-<div class="wrapper-table mt-4">
+<div class="wrapper-table mt-4" *ngIf="isVerified">
     <div class="wrapper-table-header p-3">
         <div class="row">
             <div class="col-md-6">
@@ -40,4 +40,29 @@
             </div>
         </div>
     </div>
-</div>
+
+    <div class="wrapper-table-body">
+        <app-individual-table-item></app-individual-table-item>
+        <app-individual-table-item></app-individual-table-item>
+        <app-individual-table-item></app-individual-table-item>
+        <app-individual-table-item></app-individual-table-item>
+        <app-individual-table-item></app-individual-table-item>
+        <app-individual-table-item></app-individual-table-item>
+        <app-individual-table-item></app-individual-table-item>
+
+        <nav>
+            <ul class="pagination">
+                <li class="page-item disabled">
+                    <span class="page-link">&laquo;</span>
+                </li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item active">
+                    <span class="page-link">2</span>
+                </li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#">&raquo;</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
