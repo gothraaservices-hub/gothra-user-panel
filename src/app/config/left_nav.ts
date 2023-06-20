@@ -11,12 +11,12 @@ export const LEFT_NAVIGATION: LeftNavigation[] = [
     {
         label: 'My Sales',
         icon: '/assets/icons/icon-my-sales.svg',
-        path: '/my-sales/individual',
+        path: '/my-sales/individual/true',
         permission: '',
         secondary: [
             {
                 label: 'Individual',
-                path: '/my-sales/individual',
+                path: '/my-sales/individual/true',
                 permission: '',
             },
             {

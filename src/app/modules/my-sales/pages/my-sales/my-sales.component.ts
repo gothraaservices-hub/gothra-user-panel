@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { AfterViewInit, Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 
 @Component({
@@ -6,7 +6,7 @@ import { Router } from '@angular/router';
   templateUrl: './my-sales.component.html',
   styleUrls: ['./my-sales.component.scss']
 })
-export class MySalesComponent implements OnInit {
+export class MySalesComponent implements OnInit, AfterViewInit {
 
   public displayTabs: boolean = false;
   public currentTab: string = 'INDIVIDUAL';
@@ -15,13 +15,26 @@ export class MySalesComponent implements OnInit {
     private router: Router,
   ) { }
 
-  ngOnInit(): void { }
+  ngOnInit(): void {
+    const url = this.router.url;
+
+    if (url.includes('application') || url.includes('individual/false')) {
+      this.displayTabs = false;
+    } else {
+      this.displayTabs = true;
+    }
+  }
+
+  ngAfterViewInit(): void {
+    return;
+    // window.location.reload();
+  }
 
   public onClickTab(type: string): void {
     this.currentTab = type;
 
     if (type === 'INDIVIDUAL') {
-      this.router.navigate(['/my-sales/individual']);
+      this.router.navigate(['/my-sales/individual/true']);
     } else if (type === 'GROUP') {
       this.router.navigate(['/my-sales/group']);
     } else if (type === 'PRE_SALES') {

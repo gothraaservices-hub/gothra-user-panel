@@ -19,7 +19,7 @@ const routes: Routes = [
         component: MySalesComponent,
         children: [
           {
-            path: 'individual',
+            path: 'individual/:verified',
             component: IndividualSalesComponent,
           },
           {
