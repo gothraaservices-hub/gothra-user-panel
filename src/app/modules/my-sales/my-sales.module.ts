@@ -14,6 +14,8 @@ import { MySalesStatHeaderComponent } from './components/my-sales-stat-header/my
 import { IndividualTableItemComponent } from './components/individual-table-item/individual-table-item.component';
 import { GroupSalesTableComponent } from './components/group-sales-table/group-sales-table.component';
 import { GroupSalesStatHeaderComponent } from './components/group-sales-stat-header/group-sales-stat-header.component';
+import { IndividualSalesTableComponent } from './components/individual-sales-table/individual-sales-table.component';
+import { GroupSalesTableItemComponent } from './components/group-sales-table-item/group-sales-table-item.component';
 
 @NgModule({
   declarations: [
@@ -26,6 +28,8 @@ import { GroupSalesStatHeaderComponent } from './components/group-sales-stat-hea
     IndividualTableItemComponent,
     GroupSalesTableComponent,
     GroupSalesStatHeaderComponent,
+    IndividualSalesTableComponent,
+    GroupSalesTableItemComponent,
   ],
   imports: [
     CommonModule,

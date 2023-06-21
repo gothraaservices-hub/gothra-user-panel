@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, Input, OnInit } from '@angular/core';
 
 @Component({
   selector: 'app-individual-table-item',
@@ -7,7 +7,7 @@ import { Component, OnInit } from '@angular/core';
 })
 export class IndividualTableItemComponent implements OnInit {
 
-  panelOpenState = false;
+  @Input() index: number = 0;
 
   constructor() { }
 

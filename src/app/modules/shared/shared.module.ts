@@ -6,6 +6,7 @@ import { LeftPanelComponent } from './layout/left-panel/left-panel.component';
 import { RightPanelComponent } from './layout/right-panel/right-panel.component';
 
 import { MatRadioModule } from '@angular/material/radio';
+import { MatTooltipModule } from '@angular/material/tooltip';
 import { MatCheckboxModule } from '@angular/material/checkbox';
 import { MatExpansionModule } from '@angular/material/expansion';
 
@@ -23,6 +24,7 @@ import { PanelHeaderComponent } from './components/panel-header/panel-header.com
     EnumeratePipe,
 
     MatRadioModule,
+    MatTooltipModule,
     MatCheckboxModule,
     MatExpansionModule,
   ],
@@ -31,6 +33,7 @@ import { PanelHeaderComponent } from './components/panel-header/panel-header.com
     RouterModule,
 
     MatRadioModule,
+    MatTooltipModule,
     MatCheckboxModule,
     MatExpansionModule,
   ]
