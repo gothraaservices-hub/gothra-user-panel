@@ -1,5 +1,5 @@
 <div class="row mb-4" *ngIf="displayTabs">
-    <div class="col-md-12">
+    <div class="col-md-6">
         <ul class="tabs">
             <li [ngClass]="currentTab === 'INDIVIDUAL' ? 'active' : '' " (click)="onClickTab('INDIVIDUAL')">Individual
             </li>
@@ -8,6 +8,10 @@
             <li [ngClass]="currentTab === 'PRE_SALES' ? 'active' : '' " (click)="onClickTab('PRE_SALES')">Pre Sales
             </li>
         </ul>
+    </div>
+    <div class="col-md-6 d-flex justify-content-end">
+        <button class="button-primary-inverse no-border" *ngIf="currentTab === 'GROUP' "
+            routerLink="/my-sales/group-settings">View Group Settings</button>
     </div>
 </div>
 
