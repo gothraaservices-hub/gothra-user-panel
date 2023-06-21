@@ -23,6 +23,14 @@ export class MySalesComponent implements OnInit, AfterViewInit {
     } else {
       this.displayTabs = true;
     }
+
+    if (url.includes('individual')) {
+      this.currentTab = 'INDIVIDUAL';
+    } else if (url.includes('group')) {
+      this.currentTab = 'GROUP';
+    } else {
+      this.currentTab = 'PRE_SALES'
+    }
   }
 
   ngAfterViewInit(): void {

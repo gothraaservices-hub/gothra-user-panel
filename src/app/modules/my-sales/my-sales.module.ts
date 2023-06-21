@@ -12,6 +12,8 @@ import { IndividualSalesComponent } from './pages/my-sales/individual-sales/indi
 import { IndependentDelaerApplicationFormComponent } from './pages/my-sales/individual-sales/independent-delaer-application-form/independent-delaer-application-form.component';
 import { MySalesStatHeaderComponent } from './components/my-sales-stat-header/my-sales-stat-header.component';
 import { IndividualTableItemComponent } from './components/individual-table-item/individual-table-item.component';
+import { GroupSalesTableComponent } from './components/group-sales-table/group-sales-table.component';
+import { GroupSalesStatHeaderComponent } from './components/group-sales-stat-header/group-sales-stat-header.component';
 
 @NgModule({
   declarations: [
@@ -22,6 +24,8 @@ import { IndividualTableItemComponent } from './components/individual-table-item
     IndependentDelaerApplicationFormComponent,
     MySalesStatHeaderComponent,
     IndividualTableItemComponent,
+    GroupSalesTableComponent,
+    GroupSalesStatHeaderComponent,
   ],
   imports: [
     CommonModule,

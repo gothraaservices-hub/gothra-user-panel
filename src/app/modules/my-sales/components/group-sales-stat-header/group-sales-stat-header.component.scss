@@ -1,0 +1,37 @@
+@import "/src/theme/colors.scss";
+
+.wrapper {
+    background-color: #0040C10D;
+    border-radius: 8px;
+
+    .title {
+        font-weight: 500;
+        font-size: 16px;
+    }
+
+    .wrapper-item {
+        .sub-title {
+            margin-bottom: 5px;
+            color: #1C1C1C;
+            font-weight: 400;
+            font-size: 14px;
+        }
+
+        .progress {
+            height: 25px !important;
+
+            .progress-bar {
+                color: #000;
+                font-weight: 500;
+            }
+        }
+
+        .value {
+            font-weight: 600;
+        }
+    }
+
+    .border-right {
+        border-right: 1px solid $color-layout-border-grey;
+    }
+}

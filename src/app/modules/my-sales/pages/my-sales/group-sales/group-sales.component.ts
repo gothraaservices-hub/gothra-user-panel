@@ -7,9 +7,9 @@ import { Component, OnInit } from '@angular/core';
 })
 export class GroupSalesComponent implements OnInit {
 
+  public hasGroups: boolean = false;
+
   constructor() { }
 
-  ngOnInit(): void {
-  }
-
+  ngOnInit(): void { }
 }
