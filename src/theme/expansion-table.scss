@@ -1,0 +1,32 @@
+.mat-expansion-panel.table-expansion-panel {
+    box-shadow: none !important;
+    border-bottom: 1px solid $color-layout-border-grey;
+
+    .mat-expansion-panel-body {
+        padding: 0 !important;
+    }
+}
+
+.expansion-table {
+    width: 100%;
+    font-size: 14px;
+
+    thead {
+        th {
+            background-color: #EAECF0;
+            font-weight: 400;
+            padding: 6px 20px;
+            color: #70707B;
+        }
+    }
+
+    tbody {
+        tr {
+            border-bottom: 1px solid $color-layout-border-grey;
+
+            td {
+                padding: 10px 20px;
+            }
+        }
+    }
+}

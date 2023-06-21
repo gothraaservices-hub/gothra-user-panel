@@ -1,0 +1,15 @@
+<div class="row" *ngIf="hasGroups">
+    <div class="col-md-12 col-no-groups">
+        <div class="wrapper-no-groups">
+            <img src="/assets/images/img-no-groups.svg" alt="Groups not found image">
+            <p class="title">Let’s Create a Group and Earn More</p>
+            <p class="text">By working together, you can pool your resources and expertise to create something that is
+                bigger and better than anything you could do on your own.</p>
+            <button class="button-primary">Create a Group</button>
+        </div>
+    </div>
+</div>
+
+<app-your-groups></app-your-groups>
+<app-group-sales-stat-header *ngIf="!hasGroups"></app-group-sales-stat-header>
+<app-group-sales-table *ngIf="!hasGroups"></app-group-sales-table>

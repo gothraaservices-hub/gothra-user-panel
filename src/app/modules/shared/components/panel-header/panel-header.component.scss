@@ -1,0 +1,9 @@
+@import '/src/theme/colors.scss';
+
+.wrapper-header {
+    display: flex;
+    align-items: center;
+    padding: 20px 30px;
+    border-bottom: 2px solid $color-layout-border-grey;
+    height: 60px;
+}

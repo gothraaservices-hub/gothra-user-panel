@@ -1,0 +1,53 @@
+<div class="wrapper-table mt-4">
+    <div class="wrapper-table-header p-3">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="wrapper-texts d-flex align-items-center">
+                    <div class="wrapper-text-left">
+                        <p class="title">Advertisements <span class="count-chip">32 ads</span></p>
+                        <p class="text">Keep track of advertisements & remaining credits</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 d-flex align-items-center justify-content-end">
+                <button class="button-primary-inverse pull-right">Add New Business</button>
+                <button class="button-primary pull-right">Create New Ad</button>
+            </div>
+        </div>
+    </div>
+    <div class="wrapper-table-filter p-3">
+        <div class="row">
+            <div class="col-md-6">
+                <input type="text" class="form-control input-search" placeholder="Search">
+            </div>
+            <div class="col-md-6 text-end">
+                <input type="text" class="form-control input-filter" placeholder="Filter by Business">
+            </div>
+        </div>
+    </div>
+
+    <div class="wrapper-table-body">
+        <app-individual-table-item [index]="0"></app-individual-table-item>
+        <app-individual-table-item [index]="1"></app-individual-table-item>
+        <app-individual-table-item [index]="2"></app-individual-table-item>
+        <app-individual-table-item [index]="3"></app-individual-table-item>
+        <app-individual-table-item [index]="4"></app-individual-table-item>
+        <app-individual-table-item [index]="5"></app-individual-table-item>
+        <app-individual-table-item [index]="6"></app-individual-table-item>
+
+        <nav>
+            <ul class="pagination">
+                <li class="page-item disabled">
+                    <span class="page-link">&laquo;</span>
+                </li>
+                <li class="page-item"><a class="page-link" href="#">1</a></li>
+                <li class="page-item active">
+                    <span class="page-link">2</span>
+                </li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#">&raquo;</a>
+                </li>
+            </ul>
+        </nav>
+    </div>

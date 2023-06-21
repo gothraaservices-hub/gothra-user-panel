@@ -1,0 +1,33 @@
+@import '/src/theme/colors.scss';
+
+.row-wrapper {
+    margin-top: -20px;
+}
+
+mat-radio-group {
+    label {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    mat-radio-button {
+        margin-right: 50px;
+    }
+}
+
+.col-tnc {
+    p {
+        width: 95%;
+    }
+}
+
+.row-buttons {
+    button {
+        width: 100px;
+        margin-right: 20px;
+    }
+}
+
+.col-left {
+    border-right: 2px solid $color-layout-border-grey;
+}

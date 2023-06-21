@@ -8,8 +8,11 @@
     background-color: $color-white;
 
     .wrapper-header {
-        padding: 20px 20px 20px 30px;
+        padding: 20px 30px;
         border-bottom: 2px solid $color-layout-border-grey;
+        height: 60px;
+        display: flex;
+        align-items: center;
     }
 
     .wrapper-nav {

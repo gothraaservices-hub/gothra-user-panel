@@ -8,3 +8,13 @@
     text-decoration: underline;
     cursor: pointer;
 }
+
+.pagination {
+    a {
+        color: $color-primary !important;
+    }
+
+    .active span {
+        background-color: $color-primary !important;
+    }
+}
