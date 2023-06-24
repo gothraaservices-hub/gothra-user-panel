@@ -1,3 +1,6 @@
-<div class="wrapper-header">
-    <span></span>
+<div class="wrapper-header d-flex align-items-center">
+    <img src="/assets/icons/icon-breadcrumb.svg" alt="Icon Breadcrumb">
+    <p class="m-0" *ngFor="let item of breadcrumb; let i = index"
+        [ngClass]="i === breadcrumb.length - 1 ? 'active' : '' " (click)="onBreadcrumbClick(item.route)"> {{
+        item.breadcrumb }} <span *ngIf="i !== breadcrumb.length - 1">/</span></p>
 </div>
