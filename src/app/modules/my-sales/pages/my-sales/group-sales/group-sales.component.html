@@ -5,11 +5,21 @@
             <p class="title">Let’s Create a Group and Earn More</p>
             <p class="text">By working together, you can pool your resources and expertise to create something that is
                 bigger and better than anything you could do on your own.</p>
-            <button class="button-primary">Create a Group</button>
+            <button class="button-primary" (click)="onCreateNewGroup()">Create a Group</button>
         </div>
     </div>
 </div>
 
-<app-your-groups></app-your-groups>
+<app-your-groups *ngIf="!hasGroups"></app-your-groups>
 <app-group-sales-stat-header *ngIf="!hasGroups"></app-group-sales-stat-header>
 <app-group-sales-table *ngIf="!hasGroups"></app-group-sales-table>
+
+<ng-template #drawer let-offcanvas>
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Create New Group</h5>
+        <img src="/assets/icons/icon-close.svg" class="icon-close" alt="Icon Close" (click)="offcanvas.dismiss()">
+    </div>
+    <div class="offcanvas-body">
+        <app-create-new-group></app-create-new-group>
+    </div>
+</ng-template>

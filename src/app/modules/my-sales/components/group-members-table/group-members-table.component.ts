@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, EventEmitter, OnInit, Output } from '@angular/core';
 
 @Component({
   selector: 'app-group-members-table',
@@ -6,10 +6,14 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./group-members-table.component.scss']
 })
 export class GroupMembersTableComponent implements OnInit {
+  @Output()
+  addNewMemberEventEmitter = new EventEmitter<boolean>();
 
   constructor() { }
 
-  ngOnInit(): void {
-  }
+  ngOnInit(): void { }
 
+  public onAddNewMember(): void {
+    this.addNewMemberEventEmitter.emit(true);
+  }
 }

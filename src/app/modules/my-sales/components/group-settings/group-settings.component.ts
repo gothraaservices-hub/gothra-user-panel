@@ -1,4 +1,6 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ViewChild } from '@angular/core';
+
+import { DrawerService } from 'src/app/modules/shared/services/drawer.service';
 
 @Component({
   selector: 'app-group-settings',
@@ -6,10 +8,20 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./group-settings.component.scss']
 })
 export class GroupSettingsComponent implements OnInit {
+  @ViewChild('drawer', { static: false })
+  drawer!: HTMLElement;
 
-  constructor() { }
+  constructor(
+    private _drawerService: DrawerService,
+  ) { }
 
-  ngOnInit(): void {
+  ngOnInit(): void { }
+
+  public onCreateNewGroup(): void {
+    this._drawerService.open(this.drawer);
   }
 
+  public onAddNewMember(event: any): void {
+    if (event) this._drawerService.open(this.drawer);
+  }
 }

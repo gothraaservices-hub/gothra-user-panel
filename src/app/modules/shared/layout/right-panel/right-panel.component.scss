@@ -1,5 +1,9 @@
 @import '/src/theme/colors.scss';
 
+.wrapper {
+    width: 400px;
+}
+
 .right-panel {
     width: 82%;
     float: right;
@@ -10,4 +14,9 @@
     padding: 20px;
     height: 93vh;
     overflow: scroll;
+}
+
+.icon-close {
+    float: right;
+    cursor: pointer;
 }
