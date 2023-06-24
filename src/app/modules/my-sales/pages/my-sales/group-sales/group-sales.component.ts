@@ -1,4 +1,6 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ViewChild } from '@angular/core';
+
+import { DrawerService } from 'src/app/modules/shared/services/drawer.service';
 
 @Component({
   selector: 'app-group-sales',
@@ -6,10 +8,18 @@ import { Component, OnInit } from '@angular/core';
   styleUrls: ['./group-sales.component.scss']
 })
 export class GroupSalesComponent implements OnInit {
+  @ViewChild('drawer', { static: false })
+  drawer!: HTMLElement;
 
-  public hasGroups: boolean = false;
+  public hasGroups: boolean = true;
 
-  constructor() { }
+  constructor(
+    private _drawerService: DrawerService
+  ) { }
 
   ngOnInit(): void { }
+
+  public onCreateNewGroup(): void {
+    this._drawerService.open(this.drawer);
+  }
 }

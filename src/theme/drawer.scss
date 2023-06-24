@@ -1,0 +1,9 @@
+@import "/src/theme/colors.scss";
+
+.offcanvas-header {
+    border-bottom: 1px solid $color-layout-border-grey;
+
+    .icon-close {
+        cursor: pointer;
+    }
+}
