@@ -14,7 +14,7 @@ export class GroupSalesComponent implements OnInit {
   public hasGroups: boolean = true;
 
   constructor(
-    private _drawerService: DrawerService
+    private _drawerService: DrawerService,
   ) { }
 
   ngOnInit(): void { }

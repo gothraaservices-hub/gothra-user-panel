@@ -20,6 +20,7 @@ import { GroupSalesTableItemComponent } from './components/group-sales-table-ite
 import { IndividualSalesTableComponent } from './components/individual-sales-table/individual-sales-table.component';
 import { GroupSalesStatHeaderComponent } from './components/group-sales-stat-header/group-sales-stat-header.component';
 import { IndependentDelaerApplicationFormComponent } from './pages/my-sales/individual-sales/independent-delaer-application-form/independent-delaer-application-form.component';
+import { AddNewMemberComponent } from './components/add-new-member/add-new-member.component';
 
 @NgModule({
   declarations: [
@@ -38,6 +39,7 @@ import { IndependentDelaerApplicationFormComponent } from './pages/my-sales/indi
     GroupSalesStatHeaderComponent,
     IndividualSalesTableComponent,
     IndependentDelaerApplicationFormComponent,
+    AddNewMemberComponent,
   ],
   imports: [
     CommonModule,

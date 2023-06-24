@@ -7,3 +7,17 @@
         cursor: pointer;
     }
 }
+
+.offcanvas-footer {
+    padding: 15px;
+    border-top: 1px solid $color-layout-border-grey;
+
+    .drawer-action-buttons {
+        display: flex;
+        justify-content: flex-end;
+
+        button {
+            margin-left: 10px;
+        }
+    }
+}
