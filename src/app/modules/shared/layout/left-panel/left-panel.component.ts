@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 
-import { LeftNavigation } from 'src/app/models/LeftNavigation';
+import { LeftNavigation } from 'src/app/modules/shared/models/LeftNavigation';
 
 import { LEFT_NAVIGATION } from 'src/app/config/left_nav';
 

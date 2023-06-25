@@ -1,13 +1,15 @@
 import { Injectable } from '@angular/core';
 import { Router } from '@angular/router';
 import { Observable, Subject } from 'rxjs';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpHeaders, HttpParams } from '@angular/common/http';
 
 import { SnackbarService } from '../../shared/services/snackbar.service';
 
 import { environment } from 'src/environments/environment';
 
 import { SignupFormGroupDefinition } from '../components/signup/SignupFormGroupDefinition';
+import { LoginResponse } from '../models/LoginServiceResponse';
+
 import { REGISTER_SUCCESS_MESSAGE } from '../components/signup/SignupFormConstants';
 
 @Injectable({
@@ -16,6 +18,7 @@ import { REGISTER_SUCCESS_MESSAGE } from '../components/signup/SignupFormConstan
 export class AuthService {
 
   protected readonly API_URL = environment.API_URL;
+  protected readonly AUTH_API_URL = environment.AUTH_API_URL;
 
   private isLoadingSub = new Subject<boolean>();
 
@@ -44,18 +47,34 @@ export class AuthService {
       },
       error: error => {
         this.setLoadingStatus(false);
+        this._snackbarService.show(error.errors.userData[0]);
       }
     });
   }
 
-  public login(data: any): void {
-    this.http.put(`${this.API_URL}/auth/realms/Gothraa/protocol/openid-connect/token`, data).subscribe({
-      next: result => {
-        console.log(result)
+  public login(data: HttpParams): void {
+    this.setLoadingStatus(true);
+    const headers = new HttpHeaders().set('Content-Type', 'application/x-www-form-urlencoded');
+
+    this.http.post<LoginResponse>(`${this.AUTH_API_URL}/auth/realms/Gothraa/protocol/openid-connect/token`, data.toString(), { headers: headers }).subscribe({
+      next: (result: LoginResponse) => {
+        const now = new Date();
+        const expirationDate = new Date(now.getTime() + result.expires_in * 1000);
+
+        this.saveAuthData(result.access_token, expirationDate);
+        this.router.navigate(['/my-sales/individual/false']);
+        this.setLoadingStatus(false);
+        this._snackbarService.show('Welcome to Gothraa!');
       },
       error: error => {
-
+        this.setLoadingStatus(false);
+        this._snackbarService.show(error.error.error_description);
       }
     });
+  }
+
+  private saveAuthData(token: string, expirationDate: Date): void {
+    localStorage.setItem('token', token);
+    localStorage.setItem('expiration', expirationDate.toISOString());
   }
 }

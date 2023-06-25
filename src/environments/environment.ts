@@ -4,7 +4,11 @@
 
 export const environment = {
   production: false,
-  API_URL: 'https://gothraa-user-ms.azurewebsites.net'
+  API_URL: 'https://gothraa-user-ms.azurewebsites.net',
+  AUTH_API_URL: 'https://gothraa-identity.azurewebsites.net',
+  GRANT_TYPE: 'password',
+  CLIENT_ID: 'gothraa-client',
+  CLIENT_SECRET: 'pCBKCAT8vfXcxx0SAc7hSxhWx3do1osa',
 };
 
 /*

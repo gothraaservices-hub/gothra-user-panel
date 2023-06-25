@@ -1,4 +1,4 @@
-import { LeftNavigation } from "../models/LeftNavigation";
+import { LeftNavigation } from "../modules/shared/models/LeftNavigation";
 
 export const LEFT_NAVIGATION: LeftNavigation[] = [
     {

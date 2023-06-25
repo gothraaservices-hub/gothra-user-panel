@@ -72,3 +72,13 @@ app-auth-tesimonitials-footer {
         display: none;
     }
 }
+
+.spinner-border {
+    position: relative;
+    top: 2px;
+    right: 20px;
+    --bs-spinner-width: 20px;
+    --bs-spinner-height: 20px;
+    --bs-spinner-vertical-align: -0.125em;
+    --bs-spinner-border-width: 2px;
+}

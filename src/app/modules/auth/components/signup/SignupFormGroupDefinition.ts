@@ -1,4 +1,4 @@
-import { email, minLength, notEmpty, prop, propArray, propObject, required } from "@rxweb/reactive-form-validators";
+import { email, minLength, notEmpty, required } from "@rxweb/reactive-form-validators";
 
 export class SignupFormGroupDefinition {
     @notEmpty({ message: 'First name is required' })
