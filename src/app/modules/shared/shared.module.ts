@@ -18,7 +18,7 @@ import { NgbOffcanvasModule } from '@ng-bootstrap/ng-bootstrap';
 
 import { EnumeratePipe } from 'src/app/pipes/enumerate.pipe';
 
-import { AuthService } from '../auth/services/auth.service';
+import { AuthGuard } from '../auth/services/auth.guard';
 import { SnackbarService } from './services/snackbar.service';
 
 @NgModule({
@@ -57,8 +57,8 @@ import { SnackbarService } from './services/snackbar.service';
     NgbOffcanvasModule,
   ],
   providers: [
-    AuthService,
     SnackbarService,
+    AuthGuard
   ]
 })
 export class SharedModule { }

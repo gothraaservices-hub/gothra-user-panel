@@ -30,7 +30,8 @@
                             <a class="a-link pull-right" routerLink="/auth/forgot-password">Forgot password</a>
                         </div>
 
-                        <button class="button-primary mb-4" type="submit" (click)="onSubmit()">
+                        <button class="button-primary mb-4" type="submit" [disabled]="form.invalid"
+                            (click)="onSubmit()">
                             <div class="spinner-border text-light" role="status" *ngIf="isLoading"></div>
                             Sign In
                         </button>

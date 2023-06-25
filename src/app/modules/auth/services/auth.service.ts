@@ -20,13 +20,17 @@ export class AuthService {
   protected readonly API_URL = environment.API_URL;
   protected readonly AUTH_API_URL = environment.AUTH_API_URL;
 
+  public isAuthenticated: boolean = false;
+
   private isLoadingSub = new Subject<boolean>();
 
   constructor(
     private http: HttpClient,
     private router: Router,
     private _snackbarService: SnackbarService
-  ) { }
+  ) {
+    console.log('WORKSWORKS')
+  }
 
   public setLoadingStatus(status: boolean): void {
     this.isLoadingSub.next(status);
@@ -34,6 +38,14 @@ export class AuthService {
 
   public getLoadingStatus(): Observable<boolean> {
     return this.isLoadingSub.asObservable();
+  }
+
+  public getIsAuth(): boolean {
+    console.log('getAuth()');
+    setTimeout(() => {
+      console.log(this.isAuthenticated)
+    }, 5000);
+    return this.isAuthenticated;
   }
 
   public register(data: SignupFormGroupDefinition): void {
@@ -61,6 +73,9 @@ export class AuthService {
         const now = new Date();
         const expirationDate = new Date(now.getTime() + result.expires_in * 1000);
 
+        this.isAuthenticated = true;
+        console.log(this.getIsAuth())
+        console.log(this.isAuthenticated)
         this.saveAuthData(result.access_token, expirationDate);
         this.router.navigate(['/my-sales/individual/false']);
         this.setLoadingStatus(false);
@@ -76,5 +91,19 @@ export class AuthService {
   private saveAuthData(token: string, expirationDate: Date): void {
     localStorage.setItem('token', token);
     localStorage.setItem('expiration', expirationDate.toISOString());
+  }
+
+  private getAuthData(): any {
+    const token = localStorage.getItem('token');
+    const expirationDate = localStorage.getItem('expiration');
+
+    if (!token || !expirationDate) {
+      return;
+    }
+
+    return {
+      token: token,
+      expiration: new Date(expirationDate)
+    }
   }
 }

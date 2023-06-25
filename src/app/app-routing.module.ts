@@ -2,6 +2,8 @@ import { NgModule } from '@angular/core';
 
 import { RouterModule, Routes } from '@angular/router';
 
+import { AuthGuard } from './modules/auth/services/auth.guard';
+
 const routes: Routes = [
   {
     path: '',
@@ -16,6 +18,7 @@ const routes: Routes = [
   },
   {
     path: 'my-sales',
+    canActivate: [AuthGuard],
     loadChildren: () =>
       import('./modules/my-sales/my-sales.module')
         .then(m => m.MySalesModule)
