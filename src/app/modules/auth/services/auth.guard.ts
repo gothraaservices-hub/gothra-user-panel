@@ -9,9 +9,9 @@ import { SnackbarService } from '../../shared/services/snackbar.service';
 export class AuthGuard implements CanActivate {
 
     constructor(
+        private router: Router,
         private _authService: AuthService,
         private _snackbarService: SnackbarService,
-        private router: Router,
     ) { }
 
     canActivate(): boolean | Observable<boolean> | Promise<boolean> {

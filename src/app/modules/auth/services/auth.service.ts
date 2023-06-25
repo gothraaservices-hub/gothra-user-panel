@@ -20,7 +20,9 @@ export class AuthService {
   protected readonly API_URL = environment.API_URL;
   protected readonly AUTH_API_URL = environment.AUTH_API_URL;
 
-  public isAuthenticated: boolean = false;
+  private isAuthenticated: boolean = false;
+  private token: string | null = '';
+  private tokenTimer: any;
 
   private isLoadingSub = new Subject<boolean>();
 
@@ -28,9 +30,7 @@ export class AuthService {
     private http: HttpClient,
     private router: Router,
     private _snackbarService: SnackbarService
-  ) {
-    console.log('WORKSWORKS')
-  }
+  ) { }
 
   public setLoadingStatus(status: boolean): void {
     this.isLoadingSub.next(status);
@@ -41,10 +41,6 @@ export class AuthService {
   }
 
   public getIsAuth(): boolean {
-    console.log('getAuth()');
-    setTimeout(() => {
-      console.log(this.isAuthenticated)
-    }, 5000);
     return this.isAuthenticated;
   }
 
@@ -74,8 +70,7 @@ export class AuthService {
         const expirationDate = new Date(now.getTime() + result.expires_in * 1000);
 
         this.isAuthenticated = true;
-        console.log(this.getIsAuth())
-        console.log(this.isAuthenticated)
+
         this.saveAuthData(result.access_token, expirationDate);
         this.router.navigate(['/my-sales/individual/false']);
         this.setLoadingStatus(false);
@@ -93,6 +88,36 @@ export class AuthService {
     localStorage.setItem('expiration', expirationDate.toISOString());
   }
 
+  private clearAuthData(): void {
+    localStorage.clear();
+  }
+
+  public autoAuthUser(): void {
+    const authData = this.getAuthData();
+
+    if (!authData) {
+      return;
+    }
+
+    const now = new Date();
+    const expiresIn = authData.expiration.getTime() - now.getTime();
+
+    if (expiresIn > 0) {
+      this.token = authData.token;
+      this.isAuthenticated = true;
+
+      this.setAuthTimer(expiresIn / 1000);
+    } else {
+      this.clearAuthData();
+    }
+  }
+
+  private setAuthTimer(expiresIn: number): void {
+    this.tokenTimer = setTimeout(() => {
+      this.logout();
+    }, expiresIn * 1000);
+  }
+
   private getAuthData(): any {
     const token = localStorage.getItem('token');
     const expirationDate = localStorage.getItem('expiration');
@@ -105,5 +130,16 @@ export class AuthService {
       token: token,
       expiration: new Date(expirationDate)
     }
+  }
+
+  public logout(): void {
+    this.token = null;
+    this.isAuthenticated = false;
+
+    this.clearAuthData();
+    clearTimeout(this.tokenTimer);
+
+    this.router.navigate(['/auth/signin']);
+    this._snackbarService.show('See you soon!');
   }
 }
