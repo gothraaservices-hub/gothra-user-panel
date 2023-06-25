@@ -14,6 +14,7 @@ import { MatSnackBarModule } from '@angular/material/snack-bar';
 import { MatCheckboxModule } from '@angular/material/checkbox';
 import { MatExpansionModule } from '@angular/material/expansion';
 
+import { NgSelectModule } from '@ng-select/ng-select';
 import { NgbOffcanvasModule } from '@ng-bootstrap/ng-bootstrap';
 
 import { EnumeratePipe } from 'src/app/pipes/enumerate.pipe';
@@ -42,6 +43,7 @@ import { SnackbarService } from './services/snackbar.service';
     MatExpansionModule,
 
     NgbOffcanvasModule,
+    NgSelectModule,
   ],
   exports: [
     EnumeratePipe,
@@ -55,6 +57,7 @@ import { SnackbarService } from './services/snackbar.service';
     MatExpansionModule,
 
     NgbOffcanvasModule,
+    NgSelectModule
   ],
   providers: [
     SnackbarService,
