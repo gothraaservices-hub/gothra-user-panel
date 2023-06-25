@@ -10,12 +10,16 @@ import { MatRadioModule } from '@angular/material/radio';
 import { MatDialogModule } from '@angular/material/dialog';
 import { MatSidenavModule } from '@angular/material/sidenav';
 import { MatTooltipModule } from '@angular/material/tooltip';
+import { MatSnackBarModule } from '@angular/material/snack-bar';
 import { MatCheckboxModule } from '@angular/material/checkbox';
 import { MatExpansionModule } from '@angular/material/expansion';
 
 import { NgbOffcanvasModule } from '@ng-bootstrap/ng-bootstrap';
 
 import { EnumeratePipe } from 'src/app/pipes/enumerate.pipe';
+
+import { AuthService } from '../auth/services/auth.service';
+import { SnackbarService } from './services/snackbar.service';
 
 @NgModule({
   declarations: [
@@ -33,6 +37,7 @@ import { EnumeratePipe } from 'src/app/pipes/enumerate.pipe';
     MatDialogModule,
     MatTooltipModule,
     MatSidenavModule,
+    MatSnackBarModule,
     MatCheckboxModule,
     MatExpansionModule,
 
@@ -46,9 +51,14 @@ import { EnumeratePipe } from 'src/app/pipes/enumerate.pipe';
     MatTooltipModule,
     MatSidenavModule,
     MatCheckboxModule,
+    MatSnackBarModule,
     MatExpansionModule,
 
     NgbOffcanvasModule,
   ],
+  providers: [
+    AuthService,
+    SnackbarService,
+  ]
 })
 export class SharedModule { }

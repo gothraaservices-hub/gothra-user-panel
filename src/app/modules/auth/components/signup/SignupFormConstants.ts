@@ -1,0 +1,1 @@
+export const REGISTER_SUCCESS_MESSAGE = 'Your account has been created successfully. Please login to continue';
