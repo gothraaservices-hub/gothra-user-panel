@@ -1,0 +1,15 @@
+<div class="row" *ngIf="!isVerified">
+    <div class="col-md-12 col-no-application">
+        <div class="wrapper-no-application">
+            <img src="/assets/images/img-no-application-form.svg"
+                alt="Independent Dealer Application form error imeage">
+            <p class="title">Independent Dealer Application Form</p>
+            <p class="text">Apply to become an Independent Dealer today and enjoy the independence and flexibility of
+                running your own.</p>
+            <button class="button-primary" routerLink="/my-sales/application">Apply Now</button>
+        </div>
+    </div>
+</div>
+
+<app-my-sales-stat-header *ngIf="isVerified"></app-my-sales-stat-header>
+<app-individual-sales-table *ngIf="isVerified"></app-individual-sales-table>

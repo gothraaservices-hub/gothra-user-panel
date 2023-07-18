@@ -1,0 +1,36 @@
+@import '/src/theme/colors.scss';
+
+.wrapper-header {
+    display: flex;
+    align-items: center;
+    padding: 20px 30px;
+    border-bottom: 2px solid $color-layout-border-grey;
+    height: 60px;
+
+    img {
+        margin-right: 15px;
+    }
+
+    p {
+        color: #A0A0AB;
+        transition: 0.2s;
+    }
+
+    p:hover {
+        color: $color-black;
+        cursor: pointer;
+        transition: 0.2s;
+
+        span {
+            color: #A0A0AB;
+        }
+    }
+
+    span {
+        margin: 0 12px;
+    }
+
+    .active {
+        color: $color-primary;
+    }
+}

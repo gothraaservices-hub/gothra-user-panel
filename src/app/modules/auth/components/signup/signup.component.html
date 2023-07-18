@@ -6,7 +6,7 @@
         <div class="col-12 col-md-6 col-right">
             <form>
                 <app-auth-tesimonitials-header></app-auth-tesimonitials-header>
-                <div class="row">
+                <div class="row" [formGroup]="form">
                     <div class="col-md-12">
                         <div class="wrapper-text mt-5 mb-4">
                             <p class="title">Sign Up</p>
@@ -14,23 +14,34 @@
                         </div>
                         <div class="mb-4">
                             <label for="first-name" class="form-label">First name</label>
-                            <input type="text" class="form-control" placeholder="Enter your first name">
+                            <input type="text" class="form-control"
+                                [ngClass]="{ 'is-invalid': form.get('firstName')?.touched && form.get('firstName')?.invalid}"
+                                placeholder="Enter your first name" formControlName="firstName">
                         </div>
                         <div class="mb-4">
                             <label for="last-name" class="form-label">Last name</label>
-                            <input type="text" class="form-control" placeholder="Enter your last name">
+                            <input type="text" class="form-control"
+                                [ngClass]="{ 'is-invalid': form.get('lastName')?.touched && form.get('lastName')?.invalid}"
+                                placeholder="Enter your last name" formControlName="lastName">
                         </div>
                         <div class="mb-4">
                             <label for="email" class="form-label">Email</label>
-                            <input type="email" class="form-control" placeholder="Enter your email">
+                            <input type="email" class="form-control"
+                                [ngClass]="{ 'is-invalid': form.get('email')?.touched && form.get('email')?.invalid}"
+                                placeholder="Enter your email" formControlName="email">
                         </div>
                         <div class="mb-4">
                             <label for="password" class="form-label">Password</label>
-                            <input type="password" class="form-control" placeholder="Enter your password">
+                            <input type="password" class="form-control" placeholder="Enter your password"
+                                [ngClass]="{ 'is-invalid': form.get('password')?.touched && form.get('password')?.invalid}"
+                                formControlName="password">
                             <span class="txt-hint mt-2">Must be at least 8 characters.</span>
                         </div>
 
-                        <button class="button-primary mb-4">Get Started</button>
+                        <button class="button-primary mb-4" [disabled]="form.invalid" (click)="onSubmit()">
+                            <div class="spinner-border text-light" role="status" *ngIf="isLoading"></div>
+                            Get Started
+                        </button>
                         <button class="button-social mb-4">
                             <img src="/assets/icons/icon-google.svg" alt="Icon Google">
                             <span>Continue with Google</span>

@@ -1,5 +1,6 @@
 @import "~@angular/material/prebuilt-themes/indigo-pink.css";
 @import "~bootstrap/dist/css/bootstrap.min.css";
+@import "~@ng-select/ng-select/themes/default.theme.css";
 
 @import "./theme/theme.scss";
 @import "./theme/colors.scss";
@@ -10,3 +11,7 @@
 @import "./theme/form-control.scss";
 @import "./theme/buttons.scss";
 @import "./theme/anchor.scss";
+@import "./theme/expansion-table.scss";
+@import "./theme/chip.scss";
+@import "./theme/tables.scss";
+@import "./theme/drawer.scss";

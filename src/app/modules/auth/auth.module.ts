@@ -1,6 +1,7 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { AuthRoutingModule } from './auth-routing.module';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
 import { SharedModule } from '../shared/shared.module';
 
@@ -14,6 +15,7 @@ import { AuthTestimonialsComponent } from './components/auth-testimonials/auth-t
 import { AuthTesimonitialsHeaderComponent } from './components/auth-testimonials/auth-tesimonitials-header/auth-tesimonitials-header.component';
 import { AuthTesimonitialsFooterComponent } from './components/auth-testimonials/auth-tesimonitials-footer/auth-tesimonitials-footer.component';
 
+import { RxReactiveFormsModule } from '@rxweb/reactive-form-validators';
 
 @NgModule({
   declarations: [
@@ -30,7 +32,10 @@ import { AuthTesimonitialsFooterComponent } from './components/auth-testimonials
     AuthRoutingModule,
     CarouselModule,
 
-    SharedModule
+    SharedModule,
+    FormsModule,
+    ReactiveFormsModule,
+    RxReactiveFormsModule
   ]
 })
 export class AuthModule { }

@@ -19,3 +19,24 @@
     padding: 5px 10px;
     border-radius: 8px;
 }
+
+.button-primary:disabled {
+    background-color: #004eeb96;
+    color: $color-white;
+    border: 1px solid #FFF;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: not-allowed;
+}
+
+.button-primary-inverse {
+    background-color: $color-white;
+    color: $color-primary;
+    border: 1px solid $color-primary;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+button.no-border {
+    border: 0;
+}

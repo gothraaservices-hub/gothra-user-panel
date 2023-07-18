@@ -5,60 +5,24 @@
 
     <div class="wrapper-nav">
         <ul>
-            <li>
-                <a>
-                    <img src="/assets/icons/icon-dashboard.svg" alt="Icon Dashboard">
-                    Dashboard
-                </a>
-            </li>
-            <li>
-                <mat-accordion class="left-panel-mat-accordian">
-                    <mat-expansion-panel>
+            <li *ngFor="let nav of navigation">
+                <mat-accordion class="left-panel-mat-accordian" [hideToggle]="nav.secondary.length === 0">
+                    <mat-expansion-panel [disabled]="nav.secondary.length === 0">
                         <mat-expansion-panel-header>
-                            <mat-panel-title>
-                                <img src="/assets/icons/icon-my-sales.svg" alt="Icon Dashboard">
-                                My Sales
+                            <mat-panel-title [routerLink]="nav.path">
+                                <img [src]="nav.icon" [alt]="nav.label">
+                                {{ nav.label }}
                             </mat-panel-title>
                         </mat-expansion-panel-header>
                         <mat-panel-description>
                             <ul>
-                                <li>
-                                    <a>Individual</a>
-                                </li>
-                                <li>
-                                    <a>Group</a>
-                                </li>
-                                <li>
-                                    <a>Pre Sales</a>
+                                <li *ngFor="let subNav of nav.secondary">
+                                    <a [routerLink]="subNav.path">{{ subNav.label }}</a>
                                 </li>
                             </ul>
                         </mat-panel-description>
                     </mat-expansion-panel>
                 </mat-accordion>
-            </li>
-            <li>
-                <a>
-                    <img src="/assets/icons/icon-my-earnings.svg" alt="Icon Dashboard">
-                    My Earnings
-                </a>
-            </li>
-            <li>
-                <a>
-                    <img src="/assets/icons/icon-invest.svg" alt="Icon Dashboard">
-                    Invest
-                </a>
-            </li>
-            <li>
-                <a>
-                    <img src="/assets/icons/icon-reports.svg" alt="Icon Dashboard">
-                    Reports
-                </a>
-            </li>
-            <li>
-                <a>
-                    <img src="/assets/icons/icon-settings.svg" alt="Icon Dashboard">
-                    Settings
-                </a>
             </li>
         </ul>
     </div>

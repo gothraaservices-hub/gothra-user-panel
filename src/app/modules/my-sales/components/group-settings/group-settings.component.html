@@ -1,0 +1,19 @@
+<app-your-groups></app-your-groups>
+
+<app-group-members-table (addNewMemberEventEmitter)="onAddNewMember($event)"></app-group-members-table>
+
+<ng-template #drawer let-offcanvas>
+    <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Add New Member</h5>
+        <img src="/assets/icons/icon-close.svg" class="icon-close" alt="Icon Close" (click)="offcanvas.dismiss()">
+    </div>
+    <div class="offcanvas-body">
+        <app-add-new-member></app-add-new-member>
+    </div>
+    <div class="offcanvas-footer">
+        <div class="drawer-action-buttons">
+            <button class="button-primary-inverse">Clear</button>
+            <button class="button-primary">Save</button>
+        </div>
+    </div>
+</ng-template>
